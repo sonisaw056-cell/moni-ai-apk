@@ -1,0 +1,6 @@
+{
+  "name": "MONI AI",
+  "description": "Warm, expressive Indian Hinglish AI companion and personal assistant for Randhir with live voice, dynamic mood expressions, video/image upload, and safety-first action confirmation.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
