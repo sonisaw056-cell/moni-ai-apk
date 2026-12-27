@@ -28,6 +28,8 @@ jobs:
 
       - name: Install dependencies
         run: npm install --legacy-peer-deps
+      - name: Check capacitor android package
+        run: ls -la node_modules/@capacitor/android || npm install @capacitor/android --no-save --legacy-peer-deps
       - name: Build Debug APK
        
         run: |
